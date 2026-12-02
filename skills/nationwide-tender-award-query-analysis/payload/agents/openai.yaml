@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "全国招标中标查询及分析"
+display_name_en: "Nationwide Tender and Award Query and Analysis"
+short_description: "全国招标中标首页查询，按需核验企业与项目，半年分析披露样本、统计单位及金额口径"
+description: "查询全国跨行业招标、中标及关联采购公告，按需核验项目与企业记录；默认近30天第1页，主动续页沿用原条件。统计分析默认近6个月，明确样本覆盖、公告/项目/标段单位和预算/中标/合同金额边界，不把样本当全国市场总体。"
+default_prompt: "使用 $nationwide-tender-award-query-analysis 查询全国招标中标，默认近30天第1页；明确分析时默认近6个月，先说明样本覆盖与统计口径，再给有依据的结论和明细。"
+examples_zh:
+- "查询全国近30天招标和中标公告，先展示第1页，列出地区、采购人、公告阶段、金额口径及原文入口。"
+- "分析全国工程招标中标情况，未指定时间时默认近6个月，说明样本覆盖、去重单位、地区与采购人分布，不把样本当全市场。"
+- "对比我提供的三家企业中标记录，核验主体身份、标段及金额口径，整理共同采购人与历史线索，不用公开中标数推算中标率。"
+examples_en:
+- "Find nationwide tenders and awards from the past 30 days, starting with page one and showing regions, buyers, notice stages, amount definitions and source links."
+- "Analyze nationwide engineering tenders and awards, defaulting to the past six calendar months when unspecified, disclosing sample coverage, deduplication units and regional and buyer distributions without treating the sample as the whole market."
+- "Compare award records for my three companies, verifying entity identities, lots and amount definitions and identifying shared buyers and historical leads without deriving win rates from public award counts."
+interface:
+  display_name: "全国招标中标查询及分析"
+  short_description: "全国招标中标首页查询，按需核验企业与项目，半年分析披露样本、统计单位及金额口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $nationwide-tender-award-query-analysis 查询全国招标中标，默认近30天第1页；明确分析时默认近6个月，先说明样本覆盖与统计口径，再给有依据的结论和明细。"
